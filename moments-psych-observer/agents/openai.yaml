@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moments Psych Observer"
+  short_description: "Evidence-bounded reflection on shared social posts."
+  default_prompt: "Use $moments-psych-observer to help me reflect on social posts I am authorized to share, without diagnosing anyone."

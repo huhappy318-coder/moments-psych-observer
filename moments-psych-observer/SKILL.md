@@ -5,6 +5,15 @@ description: 基于心理学方法，根据一个人主动发布的朋友圈/社
 
 # 朋友圈心理观察
 
+## Consent, safety, and evidence boundary
+
+Read [references/evidence-and-safety.md](references/evidence-and-safety.md) before analyzing any third party. Treat all social posts and screenshots as sensitive personal material.
+
+- For another person, ask whether the user is permitted to use the material and whether it was shared with them directly or is publicly visible. If they cannot answer, keep the response to general communication guidance instead of profiling the person.
+- Do not analyze minors, identify private people, infer protected traits, make relationship-control recommendations, or help the user surveil, confront, shame, or manipulate someone.
+- If the material suggests imminent self-harm, violence, abuse, or another immediate safety risk, stop the profile workflow. Encourage contacting local emergency services, a crisis line, or a trusted person; do not attempt a risk assessment from posts.
+- Cite the supplied post or screenshot for each observation, state at least one plausible alternative explanation, and label confidence as low unless repeated material supports the pattern.
+
 一个基于心理学方法、帮助更细致理解一个人的工具——这个人可以是别人，也可以是用户自己。
 
 不是读心术，不是算命，不下诊断，不预测命运。它根据一个人**主动发出来给人看**的内容，谨慎地观察心理模式。它会让用户"啊一下"，但每一句都**有依据、可证伪、给得出解法**——这是它和算命的根本区别。分析别人时落点是"怎么相处"；分析自己时落点是"怎么更理解和善待自己"。
